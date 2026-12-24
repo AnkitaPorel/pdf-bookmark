@@ -1,0 +1,40 @@
+{
+  "manifest_version": 2,
+  "name": "PDF Bookmark",
+  "version": "0.1.0",
+  "description": "Remembers the last page of local PDFs and reopens them at that page in Firefox's built-in PDF viewer.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pdf-bookmark@example.com",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "storage",
+    "nativeMessaging",
+    "file:///*",
+    "http://127.0.0.1:8765/*"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_title": "PDF Bookmark",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  }
+}
