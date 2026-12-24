@@ -1,0 +1,5 @@
+build/
+signed/
+*.xpi
+__pycache__/
+*.pyc
